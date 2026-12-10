@@ -1,7 +1,7 @@
 // Masjid Al-Iman (BCMA Victoria) — next prayer, lock screen widget for Scriptable
 // Times come from the masjid's own Mawaqit page. If anything looks wrong, it shows a warning instead of a time.
 // Prayer times: MAWAQIT (https://mawaqit.net), used with permission. Unofficial and free; not for sale.
-const URL = "https://mawaqit.net/en/victoria-bcma-masjid"   // your masjid's MAWAQIT page
+const URL = "https://mawaqit.net/en/m/victoria-bcma-masjid"   // your masjid's MAWAQIT page (keep the /m/)
 const LON = -123.3586                     // your masjid's longitude (used for the sun check)
 const NAMES = ["الفجر", "الشروق", "الظهر", "العصر", "المغرب", "العشاء"]
 const PRAYERS = [0, 2, 3, 4, 5]           // skip sunrise

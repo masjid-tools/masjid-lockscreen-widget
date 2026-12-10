@@ -28,7 +28,7 @@ Made in Victoria, BC, Canada, for BCMA Masjid Al Iman. It's set up for that masj
 
 At the top of `Masjid.js`, change two lines:
 
-- `URL`: your masjid's MAWAQIT page, e.g. `https://mawaqit.net/en/your-masjid`
+- `URL`: your masjid's MAWAQIT page in its mobile form, e.g. `https://mawaqit.net/en/m/your-masjid` (keep the `/m/`)
 - `LON`: your masjid's longitude (used for the safety check)
 
 Then compare it once with your masjid's timetable before relying on it.
