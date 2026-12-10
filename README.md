@@ -1,4 +1,4 @@
-# Masjid Next Prayer — iPhone Lock Screen Widget 🕌
+# Masjid Next Prayer — iPhone Lock Screen Widget
 
 **Victoria, BC, Canada · Prayer times from BCMA Masjid Al Iman via [MAWAQIT](https://mawaqit.net)**
 
