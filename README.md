@@ -1,5 +1,7 @@
 # Masjid Next Prayer — iPhone Lock Screen Widget 🕌
 
+**Victoria, BC, Canada · Prayer times from BCMA Masjid Al Iman via [MAWAQIT](https://mawaqit.net)**
+
 A small, free lock screen widget that shows your masjid's next prayer time above the clock, like `العصر 2:57`. No countdown, no clutter.
 
 <img src="screenshot.jpg" width="320" alt="Lock screen showing the next prayer, Isha 7:03, above the clock">
